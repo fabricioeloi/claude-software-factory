@@ -38,8 +38,8 @@ Os comandos são arquivos Markdown lidos pelo Claude Code a partir de `.claude/c
 **Opção 1 — usar neste próprio repositório:**
 
 ```bash
-git clone https://github.com/SEU-USUARIO/software-factory-skills.git
-cd software-factory-skills
+git clone https://github.com/SEU-USUARIO/claude-software-factory.git
+cd claude-software-factory
 claude
 ```
 
@@ -47,7 +47,7 @@ claude
 
 ```bash
 # na raiz do seu projeto
-git clone https://github.com/SEU-USUARIO/software-factory-skills.git /tmp/sfs
+git clone https://github.com/SEU-USUARIO/claude-software-factory.git /tmp/sfs
 cp -r /tmp/sfs/.claude/commands/*.md .claude/commands/
 ```
 
